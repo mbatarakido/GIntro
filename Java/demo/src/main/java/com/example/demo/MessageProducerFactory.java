@@ -1,5 +1,6 @@
 package com.example.demo;
 
+// Factory class
 public class MessageProducerFactory {
     public static IMessageProducer createMessageProducer(String type) {
         if(type.equals("html")){
