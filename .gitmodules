@@ -1,0 +1,3 @@
+[submodule "Java/Java/FirstServlet"]
+	path = Java/Java/FirstServlet
+	url = https://github.com/mbatarakido/GIntro
